@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Yely Beauty Studio · Aceite de Romero 100% Natural</title>
+  <meta name="description" content="Aceite de Romero 100% natural, 30 ml. Creado por Yelianis Viamonte para acompañar tu rutina capilar y ayudar a fortalecer tu cabello desde la raíz. Yely Beauty Studio." />
+  <meta name="theme-color" content="#F7EFE3" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Yely Beauty Studio · Aceite de Romero 100% Natural" />
+  <meta property="og:description" content="Recupera la confianza en tu cabello de forma natural. Aceite de Romero 100% natural, 30 ml." />
+  <meta property="og:image" content="assets/img/product-hero.jpg" />
+  <meta property="og:locale" content="es_ES" />
+
+  <!-- Icons -->
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&family=Parisienne&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Skip link (accesibilidad) -->
+  <a class="skip-link" href="#hero" data-i18n="a11y.skip">Saltar al contenido</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header" data-header>
+    <div class="container header__inner">
+      <a href="#hero" class="brand" aria-label="Yely Beauty Studio">
+        <img src="assets/img/logo.png" alt="Yely Beauty Studio" class="brand__logo" width="56" height="56" />
+        <span class="brand__text">
+          <span class="brand__name">Yely Beauty Studio</span>
+          <span class="brand__tag">Natural · Essential · Beauty</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" data-i18n-attr="aria-label:a11y.mainMenu" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="#historia" class="nav__link" data-i18n="nav.story">Historia</a></li>
+          <li><a href="#producto" class="nav__link" data-i18n="nav.product">Producto</a></li>
+          <li><a href="#como-usarlo" class="nav__link" data-i18n="nav.howto">Cómo usarlo</a></li>
+          <li><a href="#testimonios" class="nav__link" data-i18n="nav.testimonials">Testimonios</a></li>
+          <li><a href="#contacto" class="nav__link" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Language / Idioma">
+          <svg class="lang__globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.6 2.4 15.4 0 18M12 3c-2.4 2.6-2.4 15.4 0 18"/></svg>
+          <button type="button" class="lang__btn" data-lang="es">ES</button>
+          <span class="lang__sep" aria-hidden="true">/</span>
+          <button type="button" class="lang__btn" data-lang="en">EN</button>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" data-i18n-attr="aria-label:a11y.openMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Overlay para menú móvil -->
+  <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <span class="deco deco--leaf deco--tl" aria-hidden="true"></span>
+      <span class="deco deco--leaf deco--br" aria-hidden="true"></span>
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="hero.eyebrow">Cuidado capilar natural</span></p>
+          <h1 class="hero__title" data-i18n="hero.title">Recupera la confianza en tu cabello de forma natural</h1>
+          <p class="hero__subtitle" data-i18n-html="hero.subtitle">
+            Aceite de Romero <strong>100% natural</strong>, creado para acompañarte en tu
+            rutina capilar y ayudarte a fortalecer tu cabello desde la raíz.
+          </p>
+          <div class="hero__actions">
+            <a href="#" class="btn btn--whatsapp" data-whatsapp="hero">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2A9.9 9.9 0 0 0 2.14 11.9c0 1.74.46 3.44 1.32 4.94L2 22l5.3-1.39a9.9 9.9 0 0 0 4.73 1.2h.01a9.9 9.9 0 0 0 9.9-9.9A9.9 9.9 0 0 0 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.15.83.84-3.07-.2-.31a8.2 8.2 0 1 1 15.2-4.34 8.2 8.2 0 0 1-8.2 8.19Zm4.5-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43l-.48-.01c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.26 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+              <span data-i18n="btn.buy">Comprar por WhatsApp</span>
+            </a>
+            <a href="#historia" class="btn btn--ghost" data-i18n="hero.knowStory">Conoce la historia de Yely</a>
+          </div>
+          <ul class="hero__trust">
+            <li><span class="dot"></span><span data-i18n="hero.trust1">100% natural</span></li>
+            <li><span class="dot"></span><span data-i18n="hero.trust2">30 ml</span></li>
+            <li><span class="dot"></span><span data-i18n="hero.trust3">Todo tipo de cabello</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="hero__photo">
+            <picture>
+              <source srcset="assets/img/yely-holding.webp" type="image/webp" />
+              <img src="assets/img/yely-holding.jpg" alt="Yely sosteniendo el Aceite de Romero de Yely Beauty Studio" width="1122" height="1402" fetchpriority="high" />
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE / FRANJA ============ -->
+    <div class="strip" aria-hidden="true">
+      <div class="strip__track">
+        <span>Natural</span><span aria-hidden="true">✦</span>
+        <span>Essential</span><span aria-hidden="true">✦</span>
+        <span>Beauty</span><span aria-hidden="true">✦</span>
+        <span data-i18n="strip.purpose">Hecho con propósito</span><span aria-hidden="true">✦</span>
+        <span data-i18n="product.title">Aceite de Romero</span><span aria-hidden="true">✦</span>
+        <span>Natural</span><span aria-hidden="true">✦</span>
+        <span>Essential</span><span aria-hidden="true">✦</span>
+        <span>Beauty</span><span aria-hidden="true">✦</span>
+        <span data-i18n="strip.purpose">Hecho con propósito</span><span aria-hidden="true">✦</span>
+        <span data-i18n="product.title">Aceite de Romero</span><span aria-hidden="true">✦</span>
+      </div>
+    </div>
+
+    <!-- ============ HISTORIA ============ -->
+    <section class="story section" id="historia">
+      <span class="deco deco--leaf deco--tr" aria-hidden="true"></span>
+      <span class="deco deco--leaf deco--bl deco--sm" aria-hidden="true"></span>
+      <div class="container story__grid">
+        <div class="story__media reveal">
+          <div class="story__photo">
+            <picture>
+              <source srcset="assets/img/yely-portrait.webp" type="image/webp" />
+              <img src="assets/img/yely-portrait.jpg" alt="Yelianis Viamonte, creadora de Yely Beauty Studio" width="1122" height="1402" loading="lazy" />
+            </picture>
+          </div>
+        </div>
+
+        <div class="story__content reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="story.eyebrow">Nuestra historia</span></p>
+          <h2 class="section__title" data-i18n="story.title">De una experiencia personal nació Yely Beauty Studio</h2>
+          <p class="story__text" data-i18n="story.p1">
+            Cuando Yely emigró de Cuba a El Salvador, vivió momentos de mucho cambio,
+            estrés y adaptación. En medio de esa etapa comenzó a notar la caída de su
+            cabello. Probó diferentes productos, buscó soluciones y sintió la frustración
+            de no encontrar algo que realmente conectara con lo que necesitaba.
+          </p>
+          <p class="story__text" data-i18n-html="story.p2">
+            Así descubrió el poder de una rutina natural con <strong>Aceite de Romero</strong>.
+            Hoy comparte este producto con otras personas que también quieren cuidar su
+            cabello con amor, constancia y confianza.
+          </p>
+          <blockquote class="quote">
+            <span class="quote__mark" aria-hidden="true">“</span>
+            <span data-i18n="story.quote">No vendo solo un producto. Comparto algo que nació de mi propia experiencia.”</span>
+          </blockquote>
+          <p class="signature">Yely</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEMA ============ -->
+    <section class="problem section section--sage" id="problema">
+      <span class="deco deco--leaf deco--ml deco--sm" aria-hidden="true"></span>
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span><span data-i18n="problem.eyebrow">¿Te suena familiar?</span><span class="eyebrow__line"></span></p>
+          <h2 class="section__title section__title--center" data-i18n="problem.title">
+            ¿Sientes que tu cabello se cae, está débil o no crece como antes?
+          </h2>
+          <p class="section__lead" data-i18n="problem.lead">
+            No estás sola. Muchas mujeres pasan por lo mismo y merecen una rutina que las acompañe con cariño.
+          </p>
+        </div>
+
+        <ul class="problem__grid">
+          <li class="pcard reveal">
+            <span class="pcard__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6.5 3.5c-1 2 1 3 0 5s1 2.6 0 4.2"/>
+                <path d="M10 3.5c-1 2 1 3 0 5s1 2.6 0 4.2"/>
+                <path d="M13.5 3.5c-1 2 1 3 0 5s1 2.6 0 4.2"/>
+                <path d="M18.5 5.5v7.5"/>
+                <path d="M16 10.5l2.5 2.7 2.5-2.7"/>
+              </svg>
+            </span>
+            <h3 data-i18n="problem.c1t">Caída del cabello</h3>
+            <p data-i18n="problem.c1p">Notas más cabello de lo normal en el cepillo o la almohada.</p>
+          </li>
+          <li class="pcard reveal">
+            <span class="pcard__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3.5c-1 2 1 3 0 5s1 2.6 0 4"/>
+                <path d="M12 12.5c-.8 2.2-2 3.6-3.4 5.4"/>
+                <path d="M12 12.5v5.6"/>
+                <path d="M12 12.5c.8 2.2 2 3.6 3.4 5.4"/>
+              </svg>
+            </span>
+            <h3 data-i18n="problem.c2t">Cabello débil o quebradizo</h3>
+            <p data-i18n="problem.c2p">Se rompe con facilidad y pierde cuerpo con el tiempo.</p>
+          </li>
+          <li class="pcard reveal">
+            <span class="pcard__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 3.5l1.5 5.5 5.5 1.5-5.5 1.5L11 17.5 9.5 12 4 10.5 9.5 9z"/>
+                <path d="M18.5 15.5l.6 1.9 1.9.6-1.9.6-.6 1.9-.6-1.9-1.9-.6 1.9-.6z"/>
+              </svg>
+            </span>
+            <h3 data-i18n="problem.c3t">Falta de brillo</h3>
+            <p data-i18n="problem.c3p">Se ve apagado y sin la vitalidad de antes.</p>
+          </li>
+          <li class="pcard reveal">
+            <span class="pcard__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4c3 3.4 5 5.9 5 8.4a5 5 0 0 1-10 0C7 9.9 9 7.4 12 4z"/>
+                <path d="M6 18.5L18.5 6"/>
+              </svg>
+            </span>
+            <h3 data-i18n="problem.c4t">Cuero cabelludo seco</h3>
+            <p data-i18n="problem.c4p">Sientes tirantez, resequedad o incomodidad en la raíz.</p>
+          </li>
+          <li class="pcard reveal">
+            <span class="pcard__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6.5 3.5h11"/>
+                <path d="M6.5 20.5h11"/>
+                <path d="M8 3.5v2.3c0 2 4 3.6 4 6.2s-4 4.2-4 6.2v2.3"/>
+                <path d="M16 3.5v2.3c0 2-4 3.6-4 6.2s4 4.2 4 6.2v2.3"/>
+                <path d="M9.7 17.5h4.6"/>
+              </svg>
+            </span>
+            <h3 data-i18n="problem.c5t">Crecimiento lento</h3>
+            <p data-i18n="problem.c5p">Sientes que tu cabello no avanza como te gustaría.</p>
+          </li>
+          <li class="pcard reveal">
+            <span class="pcard__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11.4 6.6C10.5 5.3 9.1 4.5 7.5 4.5 5.1 4.5 3.2 6.4 3.2 8.8c0 3.9 4.4 7.2 8.8 11.2"/>
+                <path d="M12.6 6.6c.9-1.3 2.3-2.1 3.9-2.1 2.4 0 4.3 1.9 4.3 4.3 0 3.9-4.4 7.2-8.8 11.2"/>
+                <path d="M13.6 6.8l-2.4 3.4 2.8 1.9-2.2 3"/>
+              </svg>
+            </span>
+            <h3 data-i18n="problem.c6t">Pérdida de confianza</h3>
+            <p data-i18n="problem.c6p">Tu cabello afecta cómo te sientes contigo misma.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTO ============ -->
+    <section class="product section" id="producto">
+      <span class="deco deco--leaf deco--tr" aria-hidden="true"></span>
+      <span class="deco deco--leaf deco--bl deco--sm" aria-hidden="true"></span>
+      <div class="container product__grid">
+        <div class="product__media reveal">
+          <div class="product__photo">
+            <picture>
+              <source srcset="assets/img/product-hero.webp" type="image/webp" />
+              <img src="assets/img/product-hero.jpg" alt="Frasco de Aceite de Romero Yely Beauty Studio, 30 ml" width="1200" height="1200" loading="lazy" />
+            </picture>
+          </div>
+          <div class="product__seal">100%<br /><span>natural</span></div>
+          <span class="product__pricetag" data-price aria-label="Precio">Consulta el precio</span>
+        </div>
+
+        <div class="product__content reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span><span data-i18n="product.eyebrow">Producto estrella</span></p>
+          <h2 class="section__title" data-i18n="product.title">Aceite de Romero</h2>
+          <p class="product__desc" data-i18n-html="product.desc">
+            Un aceite <strong>100% natural</strong> pensado para acompañar tu rutina
+            capilar, nutrir el cuero cabelludo y ayudar a fortalecer el cabello con constancia.
+          </p>
+
+          <ul class="product__specs">
+            <li><span class="check" aria-hidden="true"></span><span data-i18n="product.spec1">100% natural</span></li>
+            <li><span class="check" aria-hidden="true"></span><span data-i18n="product.spec2">Contenido de 30 ml</span></li>
+            <li><span class="check" aria-hidden="true"></span><span data-i18n="product.spec3">Ideal para todo tipo de cabello</span></li>
+            <li><span class="check" aria-hidden="true"></span><span data-i18n="product.spec4">Uso recomendado en tu rutina capilar</span></li>
+            <li><span class="check" aria-hidden="true"></span><span data-i18n="product.spec5">Producto de Yely Beauty Studio</span></li>
+          </ul>
+
+          <!-- Cantidad + total, y botón de contacto (preparado para carrito / pasarela) -->
+          <div class="product__buy">
+            <div class="product__qtyrow">
+              <div class="qty" role="group" data-i18n-attr="aria-label:a11y.quantity" aria-label="Cantidad">
+                <button type="button" class="qty__btn" data-qty="dec" data-i18n-attr="aria-label:a11y.minus" aria-label="Quitar uno">−</button>
+                <input type="text" class="qty__input" id="qty" value="1" inputmode="numeric" data-i18n-attr="aria-label:a11y.quantity" aria-label="Cantidad" readonly />
+                <button type="button" class="qty__btn" data-qty="inc" data-i18n-attr="aria-label:a11y.plus" aria-label="Agregar uno">+</button>
+              </div>
+              <p class="product__total" data-total></p>
+            </div>
+            <a href="#" class="btn btn--whatsapp btn--block" data-whatsapp="producto" data-buy>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2A9.9 9.9 0 0 0 2.14 11.9c0 1.74.46 3.44 1.32 4.94L2 22l5.3-1.39a9.9 9.9 0 0 0 4.73 1.2h.01a9.9 9.9 0 0 0 9.9-9.9A9.9 9.9 0 0 0 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.15.83.84-3.07-.2-.31a8.2 8.2 0 1 1 15.2-4.34 8.2 8.2 0 0 1-8.2 8.19Zm4.5-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43l-.48-.01c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.26 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+              <span data-i18n="btn.write">Escríbenos</span>
+            </a>
+          </div>
+          <p class="product__note" data-i18n="product.note">Atención personalizada · Te orientamos según tu tipo de cabello</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFICIOS ============ -->
+    <section class="benefits section section--cream" id="beneficios">
+      <span class="deco deco--leaf deco--mr" aria-hidden="true"></span>
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span><span data-i18n="benefits.eyebrow">Por qué el romero</span><span class="eyebrow__line"></span></p>
+          <h2 class="section__title section__title--center" data-i18n="benefits.title">Beneficios de incluir Aceite de Romero en tu rutina</h2>
+        </div>
+
+        <ul class="benefits__grid">
+          <li class="bcard reveal">
+            <span class="bcard__num">01</span>
+            <h3 data-i18n="benefits.b1t">Ayuda a fortalecer el cabello</h3>
+            <p data-i18n="benefits.b1p">Acompaña tu fibra capilar para que se sienta con más cuerpo y firmeza.</p>
+          </li>
+          <li class="bcard reveal">
+            <span class="bcard__num">02</span>
+            <h3 data-i18n="benefits.b2t">Aporta nutrición al cuero cabelludo</h3>
+            <p data-i18n="benefits.b2p">Nutre la raíz y ayuda a mantener un cuero cabelludo más cuidado.</p>
+          </li>
+          <li class="bcard reveal">
+            <span class="bcard__num">03</span>
+            <h3 data-i18n="benefits.b3t">Reduce la sensación de cabello débil</h3>
+            <p data-i18n="benefits.b3p">Puede ayudar a que sientas tu cabello más resistente día a día.</p>
+          </li>
+          <li class="bcard reveal">
+            <span class="bcard__num">04</span>
+            <h3 data-i18n="benefits.b4t">Acompaña el crecimiento saludable</h3>
+            <p data-i18n="benefits.b4p">Ideal como parte de una rutina natural, simple y constante.</p>
+          </li>
+          <li class="bcard reveal">
+            <span class="bcard__num">05</span>
+            <h3 data-i18n="benefits.b5t">Da brillo y suavidad</h3>
+            <p data-i18n="benefits.b5p">Aporta ese acabado natural que realza la belleza de tu cabello.</p>
+          </li>
+          <li class="bcard reveal">
+            <span class="bcard__num">06</span>
+            <h3 data-i18n="benefits.b6t">Rutina natural y constante</h3>
+            <p data-i18n="benefits.b6p">Un gesto sencillo de autocuidado que se vuelve parte de tu día.</p>
+          </li>
+        </ul>
+
+        <p class="benefits__disclaimer reveal" data-i18n="benefits.disclaimer">
+          El Aceite de Romero es un producto de cuidado capilar natural. No es un
+          medicamento ni sustituye una consulta médica. Los resultados pueden variar
+          según cada persona y dependen de la constancia en la rutina.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CÓMO USARLO ============ -->
+    <section class="howto section" id="como-usarlo">
+      <span class="deco deco--leaf deco--ml deco--sm" aria-hidden="true"></span>
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span><span data-i18n="howto.eyebrow">Tu ritual capilar</span><span class="eyebrow__line"></span></p>
+          <h2 class="section__title section__title--center" data-i18n="howto.title">Cómo usar tu Aceite de Romero</h2>
+          <p class="section__lead" data-i18n="howto.lead">Cuatro pasos sencillos para convertirlo en tu momento de autocuidado.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <h3 data-i18n="howto.s1t">Aplica unas gotas</h3>
+            <p data-i18n="howto.s1p">Coloca unas gotas directamente sobre el cuero cabelludo.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <h3 data-i18n="howto.s2t">Masajea suavemente</h3>
+            <p data-i18n="howto.s2p">Con la yema de los dedos, masajea con movimientos circulares.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <h3 data-i18n="howto.s3t">Déjalo actuar</h3>
+            <p data-i18n="howto.s3p">Permite que el aceite se absorba y nutra la raíz.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">4</span>
+            <h3 data-i18n="howto.s4t">Repite con constancia</h3>
+            <p data-i18n="howto.s4p">Incorpóralo a tu rutina de forma constante para acompañar tu cabello.</p>
+          </li>
+        </ol>
+
+        <p class="howto__note reveal" data-i18n="howto.note">
+          Los resultados dependen de la constancia y del tipo de cabello de cada persona.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONFIANZA ============ -->
+    <section class="trust section section--rosemary" id="confianza">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center eyebrow--light"><span class="eyebrow__line"></span><span data-i18n="trust.eyebrow">Nuestra promesa</span><span class="eyebrow__line"></span></p>
+          <h2 class="section__title section__title--center section__title--light" data-i18n="trust.title">Natural, cercano y hecho con propósito</h2>
+        </div>
+
+        <ul class="trust__grid">
+          <li class="tcard reveal">
+            <span class="tcard__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M11 5.4C9.4 4.2 7.2 3.5 4.7 3.5c-.8 0-1.6.1-2.3.2-.3.1-.5.3-.5.6v12c0 .4.4.7.8.6.6-.1 1.3-.2 2-.2 2.2 0 4.1.6 5.6 1.7.4.3.7.1.7-.3V5.4zm2 13.2c0 .4.3.6.7.3 1.5-1.1 3.4-1.7 5.6-1.7.7 0 1.4.1 2 .2.4.1.8-.2.8-.6v-12c0-.3-.2-.5-.5-.6-.7-.1-1.5-.2-2.3-.2-2.5 0-4.7.7-6.3 1.9v12.7z"/></svg>
+            </span>
+            <h3 data-i18n="trust.t1t">Historia real</h3>
+            <p data-i18n="trust.t1p">Nace de la experiencia personal de Yely, no de una fórmula fría de laboratorio.</p>
+          </li>
+          <li class="tcard reveal">
+            <span class="tcard__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2c4 4 6 7 6 10a6 6 0 1 1-12 0c0-3 2-6 6-10z"/></svg>
+            </span>
+            <h3 data-i18n="trust.t2t">Producto natural</h3>
+            <p data-i18n="trust.t2p">Aceite de Romero 100% natural, pensado para acompañar tu rutina capilar.</p>
+          </li>
+          <li class="tcard reveal">
+            <span class="tcard__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-9 9c0 1.6.4 3.1 1.2 4.4L3 21l4.8-1.2A9 9 0 1 0 12 3z"/></svg>
+            </span>
+            <h3 data-i18n="trust.t3t">Atención directa por WhatsApp</h3>
+            <p data-i18n="trust.t3p">Te escribimos de forma cercana y te orientamos de manera personal.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIOS ============ -->
+    <section class="testimonials section" id="testimonios">
+      <span class="deco deco--leaf deco--tr deco--sm" aria-hidden="true"></span>
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span><span data-i18n="testi.eyebrow">Experiencias</span><span class="eyebrow__line"></span></p>
+          <h2 class="section__title section__title--center" data-i18n="testi.title">Lo que dirán nuestras clientas</h2>
+        </div>
+
+        <div class="testimonials__placeholder reveal">
+          <span class="testimonials__mark" aria-hidden="true">“</span>
+          <p class="testimonials__text" data-i18n="testi.text">
+            Muy pronto compartiremos experiencias reales de nuestras clientas.
+          </p>
+          <p class="testimonials__sub" data-i18n="testi.sub">
+            Estamos construyendo esta comunidad con honestidad. Aquí aparecerán
+            testimonios auténticos de personas que ya viven su rutina con Aceite de Romero.
+          </p>
+          <a href="#" class="btn btn--outline btn--sm" data-whatsapp="testimonio" data-i18n="testi.btn">Quiero ser de las primeras</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REDES SOCIALES ============ -->
+    <section class="social section section--cream" id="redes">
+      <span class="deco deco--leaf deco--bl" aria-hidden="true"></span>
+      <div class="container social__inner reveal">
+        <h2 class="section__title section__title--center" data-i18n="social.title">Sigue a Yely Beauty Studio</h2>
+        <p class="section__lead" data-i18n="social.lead">Consejos de cuidado capilar, novedades y la historia detrás de cada frasco.</p>
+        <ul class="social__links">
+          <li>
+            <a href="#" class="slink" data-social="instagram" target="_blank" rel="noopener" aria-label="Instagram · @yelylacubanitaoficial">
+              <span class="slink__ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.42.4.68.8.9 1.4.17.4.36 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2-.22.6-.48 1-.9 1.4-.4.42-.8.68-1.4.9-.4.17-1 .36-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42-.6-.22-1-.48-1.4-.9-.42-.4-.68-.8-.9-1.4-.17-.4-.36-1-.42-2.2C2.21 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.6.48-1 .9-1.4.4-.42.8-.68 1.4-.9.4-.17 1-.36 2.2-.42C8.4 2.21 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.07-1.1.05-1.7.24-2.1.4-.5.2-.9.44-1.3.84-.4.4-.64.8-.84 1.3-.16.4-.35 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.06 3.3c.05 1.1.24 1.7.4 2.1.2.5.44.9.84 1.3.4.4.8.64 1.3.84.4.16 1 .35 2.1.4 1.2.06 1.6.06 4.7.06s3.5 0 4.7-.06c1.1-.05 1.7-.24 2.1-.4.5-.2.9-.44 1.3-.84.4-.4.64-.8.84-1.3.16-.4.35-1 .4-2.1.06-1.2.06-1.6.06-3.3s0-2.1-.06-3.3c-.05-1.1-.24-1.7-.4-2.1-.2-.5-.44-.9-.84-1.3-.4-.4-.8-.64-1.3-.84-.4-.16-1-.35-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2zm5.1-.3a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3z"/></svg>
+              </span>
+              <span class="slink__net">Instagram</span>
+              <span class="slink__handle">@yelylacubanitaoficial</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="slink" data-social="tiktok" target="_blank" rel="noopener" aria-label="TikTok · @yelylacubanita2">
+              <span class="slink__ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M16.5 3c.3 2 1.5 3.6 3.5 4v2.5c-1.3.1-2.6-.3-3.7-1v6.2a5.7 5.7 0 1 1-5.7-5.7c.3 0 .6 0 .9.08v2.6a3.1 3.1 0 1 0 2.2 3V3h2.8z"/></svg>
+              </span>
+              <span class="slink__net">TikTok</span>
+              <span class="slink__handle">@yelylacubanita2</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="slink" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook · Yely la Cubanita">
+              <span class="slink__ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.75-1.6 1.5V12h2.7l-.43 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+              </span>
+              <span class="slink__net">Facebook</span>
+              <span class="slink__handle">Yely la Cubanita</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="slink" data-social="youtube" target="_blank" rel="noopener" aria-label="YouTube · @yelylacubanita">
+              <span class="slink__ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.76-1.77C19.28 5.1 12 5.1 12 5.1s-7.28 0-8.84.43A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.76 1.77C4.72 18.9 12 18.9 12 18.9s7.28 0 8.84-.43a2.5 2.5 0 0 0 1.76-1.77C23 15.2 23 12 23 12zM9.75 15.02V8.98L15 12l-5.25 3.02z"/></svg>
+              </span>
+              <span class="slink__net">YouTube</span>
+              <span class="slink__handle">@yelylacubanita</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="cta section" id="contacto">
+      <span class="deco deco--leaf deco--tl" aria-hidden="true"></span>
+      <span class="deco deco--leaf deco--br" aria-hidden="true"></span>
+      <div class="container cta__inner reveal">
+        <p class="script-accent" data-i18n="cta.thanks">Gracias por la confianza</p>
+        <h2 class="cta__title" data-i18n="cta.title">Empieza hoy tu rutina natural con Aceite de Romero</h2>
+        <p class="cta__text" data-i18n="cta.text">Escríbenos por WhatsApp y te orientamos personalmente.</p>
+        <div class="cta__actions">
+          <a href="#" class="btn btn--whatsapp btn--lg" data-whatsapp="contacto">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2A9.9 9.9 0 0 0 2.14 11.9c0 1.74.46 3.44 1.32 4.94L2 22l5.3-1.39a9.9 9.9 0 0 0 4.73 1.2h.01a9.9 9.9 0 0 0 9.9-9.9A9.9 9.9 0 0 0 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.15.83.84-3.07-.2-.31a8.2 8.2 0 1 1 15.2-4.34 8.2 8.2 0 0 1-8.2 8.19Zm4.5-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43l-.48-.01c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.26 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+            <span data-i18n="btn.write">Escríbenos</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/img/logo.png" alt="Yely Beauty Studio" class="footer__logo" width="120" height="120" loading="lazy" />
+        <p class="footer__tag">Natural · Essential · Beauty</p>
+        <p class="footer__desc" data-i18n="footer.desc">Cuidado capilar natural, hecho con propósito desde El Salvador.</p>
+      </div>
+
+      <nav class="footer__col" data-i18n-attr="aria-label:a11y.footerNav" aria-label="Navegación del pie">
+        <h3 data-i18n="footer.explore">Explora</h3>
+        <ul>
+          <li><a href="#hero" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="#historia" data-i18n="nav.story">Historia</a></li>
+          <li><a href="#producto" data-i18n="nav.product">Producto</a></li>
+          <li><a href="#como-usarlo" data-i18n="nav.howto">Cómo usarlo</a></li>
+          <li><a href="#testimonios" data-i18n="nav.testimonials">Testimonios</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3 data-i18n="footer.contact">Contacto</h3>
+        <ul>
+          <li><a href="#" data-whatsapp="footer">WhatsApp · +503 7522 6399</a></li>
+          <li><a href="#" data-email data-i18n="footer.email">Correo electrónico</a></li>
+          <li><a href="#" data-social="instagram" target="_blank" rel="noopener">Instagram · @yelylacubanitaoficial</a></li>
+          <li><a href="#" data-social="tiktok" target="_blank" rel="noopener">TikTok · @yelylacubanita2</a></li>
+          <li><a href="#" data-social="facebook" target="_blank" rel="noopener">Facebook · Yely la Cubanita</a></li>
+          <li><a href="#" data-social="youtube" target="_blank" rel="noopener">YouTube · @yelylacubanita</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 data-i18n="footer.info">Información</h3>
+        <ul>
+          <li><a href="#" aria-disabled="true"><span data-i18n="footer.shipping">Envíos</span> <span class="soon" data-i18n="footer.soon">Próximamente</span></a></li>
+          <li><a href="#" aria-disabled="true"><span data-i18n="footer.returns">Cambios</span> <span class="soon" data-i18n="footer.soon">Próximamente</span></a></li>
+          <li><a href="#" aria-disabled="true"><span data-i18n="footer.privacy">Privacidad</span> <span class="soon" data-i18n="footer.soon">Próximamente</span></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© <span data-year>2026</span> Yely Beauty Studio. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="#" class="wa-float" data-whatsapp="flotante" data-i18n-attr="aria-label:btn.buy" aria-label="Comprar por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2A9.9 9.9 0 0 0 2.14 11.9c0 1.74.46 3.44 1.32 4.94L2 22l5.3-1.39a9.9 9.9 0 0 0 4.73 1.2h.01a9.9 9.9 0 0 0 9.9-9.9A9.9 9.9 0 0 0 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.15.83.84-3.07-.2-.31a8.2 8.2 0 1 1 15.2-4.34 8.2 8.2 0 0 1-8.2 8.19Zm4.5-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43l-.48-.01c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.05 0 1.21.88 2.38 1 2.54.12.16 1.73 2.64 4.19 3.7.58.26 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+    <span class="wa-float__pulse" aria-hidden="true"></span>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
